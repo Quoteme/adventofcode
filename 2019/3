@@ -1,0 +1,6 @@
+mass x = floor (x/3) -2
+
+main = do
+    input <- readFile "day01_input.txt"
+    let numbers = map read (lines input) :: [Realfrac Integrer]
+    print $ map mass numbers
